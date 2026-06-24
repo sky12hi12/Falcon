@@ -1,0 +1,76 @@
+{
+  "profiles": [
+    {
+      "solver_id": "dwave",
+      "display_name": "D-Wave",
+      "max_variables": 5000,
+      "parallel_capacity": 1,
+      "base_runtime_ms": 30.0,
+      "runtime_per_variable_ms": 0.02,
+      "runtime_density_factor": 18.0,
+      "base_success_probability": 0.83,
+      "success_size_decay": 1.4,
+      "success_density_decay": 2.0,
+      "cost_per_run": 0.04
+    },
+    {
+      "solver_id": "amplify_ae",
+      "display_name": "Fixstars Amplify AE",
+      "max_variables": 100000,
+      "parallel_capacity": 4,
+      "base_runtime_ms": 80.0,
+      "runtime_per_variable_ms": 0.012,
+      "runtime_density_factor": 4.0,
+      "base_success_probability": 0.78,
+      "success_size_decay": 0.4,
+      "success_density_decay": 0.8,
+      "cost_per_run": 0.02
+    },
+    {
+      "solver_id": "fujitsu_da",
+      "display_name": "Fujitsu Digital Annealer",
+      "max_variables": 100000,
+      "parallel_capacity": 2,
+      "base_runtime_ms": 110.0,
+      "runtime_per_variable_ms": 0.01,
+      "runtime_density_factor": 3.0,
+      "base_success_probability": 0.84,
+      "success_size_decay": 0.35,
+      "success_density_decay": 0.7,
+      "cost_per_run": 0.03
+    },
+    {
+      "solver_id": "toshiba_sqbm",
+      "display_name": "Toshiba SQBM+",
+      "max_variables": 100000,
+      "parallel_capacity": 2,
+      "base_runtime_ms": 95.0,
+      "runtime_per_variable_ms": 0.011,
+      "runtime_density_factor": 3.5,
+      "base_success_probability": 0.80,
+      "success_size_decay": 0.38,
+      "success_density_decay": 0.75,
+      "cost_per_run": 0.025
+    },
+    {
+      "solver_id": "hitachi",
+      "display_name": "Hitachi CMOS Annealing",
+      "max_variables": 100000,
+      "parallel_capacity": 2,
+      "base_runtime_ms": 105.0,
+      "runtime_per_variable_ms": 0.013,
+      "runtime_density_factor": 3.2,
+      "base_success_probability": 0.81,
+      "success_size_decay": 0.42,
+      "success_density_decay": 0.65,
+      "cost_per_run": 0.025
+    }
+  ],
+  "states": [
+    {"solver_id": "dwave", "estimated_queue_ms": 250.0, "active_jobs": 1},
+    {"solver_id": "amplify_ae", "estimated_queue_ms": 40.0, "active_jobs": 0},
+    {"solver_id": "fujitsu_da", "estimated_queue_ms": 100.0, "active_jobs": 0},
+    {"solver_id": "toshiba_sqbm", "estimated_queue_ms": 75.0, "active_jobs": 0},
+    {"solver_id": "hitachi", "estimated_queue_ms": 90.0, "active_jobs": 0}
+  ]
+}
